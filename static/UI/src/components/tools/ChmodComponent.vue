@@ -5,7 +5,7 @@
         Calculate Unix file permissions. Toggle checkboxes to build the permission set, or type an octal value directly.
       </p>
 
-      <v-row class="mb-4" align="center">
+      <v-row class="mb-4 align-center">
         <v-col cols="12" sm="4" md="3">
           <v-text-field
             v-model="octalInput"
@@ -73,7 +73,7 @@
 
       <v-row class="mt-6">
         <v-col cols="12">
-          <p class="text-subtitle-2 mb-2">Common presets</p>
+          <p class="text-title-small mb-2">Common presets</p>
           <v-btn
             v-for="preset in presets"
             :key="preset.label"
